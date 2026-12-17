@@ -300,6 +300,33 @@ p {
   }
 }
 
+.project__stage--phones {
+  align-items: start;
+  background: var(--ink);
+  grid-template-columns: repeat(3, minmax(0, 240px));
+  justify-content: center;
+  max-height: clamp(260px, 44vw, 560px);
+}
+
+/* A row of phone screens on a project page */
+.phones {
+  background: var(--ink);
+  display: grid;
+  gap: clamp(16px, 2.5vw, 40px);
+  grid-template-columns: 1fr 1fr;
+  padding: clamp(32px, 5vw, 72px) var(--gutter);
+}
+
+@media (min-width: 900px) {
+  .phones {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.case__text--follow {
+  padding-top: 0;
+}
+
 /* Contact and footer */
 .contact {
   background: var(--ink);
