@@ -327,6 +327,43 @@ p {
   padding-top: 0;
 }
 
+/* Catalogue pages and Trello boards */
+.project__stage--pages,
+.phones--pages {
+  background: var(--marigold);
+}
+
+.project__stage--pages {
+  grid-template-columns: repeat(3, minmax(0, 340px));
+}
+
+.project__stage--board {
+  background: var(--ink);
+  grid-template-columns: 1fr;
+}
+
+.board {
+  background: var(--ink);
+  overflow-x: auto;
+  padding: clamp(24px, 4vw, 64px) var(--gutter);
+}
+
+.board:focus-visible {
+  outline: 3px solid var(--marigold);
+  outline-offset: -3px;
+}
+
+/* Keeps the cards readable on a phone: the board scrolls sideways */
+.board img {
+  max-width: none;
+  min-width: 860px;
+  width: 100%;
+}
+
+.board--last {
+  margin-bottom: clamp(48px, 7vw, 96px);
+}
+
 /* Contact and footer */
 .contact {
   background: var(--ink);
