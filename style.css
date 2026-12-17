@@ -134,9 +134,11 @@ p {
   background: #ffc94f;
 }
 
+/* The cut-out photo stands on the line above the services */
 .intro {
   display: grid;
   gap: 48px;
+  padding-bottom: 0;
 }
 
 @media (min-width: 900px) {
@@ -145,6 +147,10 @@ p {
     gap: clamp(40px, 6vw, 96px);
     grid-template-columns: 1.35fr 1fr;
     padding-top: clamp(32px, 4vw, 56px);
+  }
+
+  .intro__text {
+    padding-bottom: clamp(56px, 7vw, 100px);
   }
 }
 
